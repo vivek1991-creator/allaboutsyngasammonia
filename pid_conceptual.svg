@@ -1,0 +1,18 @@
+<svg width="950" height="400" xmlns="http://www.w3.org/2000/svg">
+  <rect x="80" y="90" width="140" height="220" fill="#e0f0ff" stroke="#003f7d"/>
+  <text x="150" y="145" text-anchor="middle">Reactor</text>
+
+  <ellipse cx="350" cy="200" rx="80" ry="50" fill="#fff0e6" stroke="#aa5700"/>
+  <text x="350" y="205" text-anchor="middle">Compressor</text>
+
+  <rect x="520" y="160" width="140" height="80" fill="#e6ffe6" stroke="#007d1a"/>
+  <text x="590" y="205" text-anchor="middle">Heat Exchanger</text>
+
+  <rect x="720" y="130" width="160" height="140" fill="#ffe6f0" stroke="#7d003f"/>
+  <text x="800" y="205" text-anchor="middle">Separator</text>
+
+  <line x1="220" y1="200" x2="270" y2="200" stroke="black" stroke-width="3"/>
+  <line x1="430" y1="200" x2="520" y2="200" stroke="black" stroke-width="3"/>
+  <line x1="660" y1="200" x2="720" y2="200" stroke="black" stroke-width="3"/>
+</svg>
+

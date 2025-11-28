@@ -1,0 +1,21 @@
+<svg width="900" height="350" xmlns="http://www.w3.org/2000/svg">
+  <rect x="20" y="120" width="140" height="80" fill="#b3d1ff" stroke="#003f7d"/>
+  <text x="90" y="165" text-anchor="middle">Feed Prep</text>
+
+  <rect x="200" y="120" width="180" height="80" fill="#d1ffd0" stroke="#005f00"/>
+  <text x="290" y="165" text-anchor="middle">Reforming</text>
+
+  <rect x="420" y="120" width="160" height="80" fill="#fff0b3" stroke="#aa7b00"/>
+  <text x="500" y="165" text-anchor="middle">Shift + CO₂ Removal</text>
+
+  <rect x="620" y="120" width="140" height="80" fill="#ffc7c7" stroke="#7d0000"/>
+  <text x="690" y="165" text-anchor="middle">NH₃ Synthesis</text>
+
+  <rect x="800" y="120" width="120" height="80" fill="#ccffe6" stroke="#008060"/>
+  <text x="860" y="165" text-anchor="middle">Storage</text>
+
+  <line x1="160" y1="160" x2="200" y2="160" stroke="black" stroke-width="3"/>
+  <line x1="380" y1="160" x2="420" y2="160" stroke="black" stroke-width="3"/>
+  <line x1="580" y1="160" x2="620" y2="160" stroke="black" stroke-width="3"/>
+  <line x1="760" y1="160" x2="800" y2="160" stroke="black" stroke-width="3"/>
+</svg>

@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f6f8fa;
+    color: #333;
+}
+
+header {
+    background: #003f7d;
+    color: white;
+    padding: 20px 40px;
+}
+
+header .logo {
+    height: 60px;
+    float: right;
+}
+
+nav a {
+    color: #cfe4ff;
+    margin-right: 18px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active, nav a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.hero {
+    background: linear-gradient(to right, #005cbf, #003f7d);
+    color: white;
+    padding: 60px 40px;
+    text-align: center;
+}
+
+.content {
+    background: white;
+    margin: 20px;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.diagram {
+    width: 100%;
+    margin: 20px 0;
+}
+
+footer {
+    background: #003f7d;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
